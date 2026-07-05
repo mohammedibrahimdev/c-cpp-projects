@@ -527,5 +527,3 @@ int countStudents(char classname[])
 
     return count;
 }
-
-
